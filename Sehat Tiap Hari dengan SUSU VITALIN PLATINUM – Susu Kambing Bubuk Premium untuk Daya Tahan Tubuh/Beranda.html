@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITALIN Platinum Royal Jelly - Susu Kambing Bubuk Berkualitas</title>
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F5E8B0;
+            --gold-dark: #B8860B;
+            --white: #FFFFFF;
+            --gray-light: #F8F8F8;
+            --gray: #666666;
+            --black: #333333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            color: var(--white);
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            margin-right: 10px;
+            font-size: 28px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            color: var(--gold-light);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(212, 175, 55, 0.9), rgba(212, 175, 55, 0.8)), url('https://via.placeholder.com/1200x600') center/cover no-repeat;
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--gold-dark);
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 2px solid var(--white);
+        }
+        
+        .btn:hover {
+            background-color: transparent;
+            color: var(--white);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--gold-dark);
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: var(--gold);
+            margin: 15px auto;
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Gallery Section */
+        .gallery {
+            background-color: var(--gray-light);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        /* Benefits Section */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid var(--gold);
+            transition: transform 0.3s ease;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: var(--gold);
+        }
+        
+        /* Composition Section */
+        .composition {
+            background-color: var(--gray-light);
+        }
+        
+        .composition-content {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        
+        .composition-item {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .composition-icon {
+            font-size: 50px;
+            color: var(--gold);
+            flex-shrink: 0;
+        }
+        
+        /* Usage Section */
+        .usage-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        
+        .step {
+            flex: 1;
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background-color: var(--gold);
+            color: var(--white);
+            border-radius: 50%;
+            line-height: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        /* Product Details */
+        .product-details {
+            background-color: var(--gray-light);
+        }
+        
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .detail-item {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .detail-label {
+            font-weight: bold;
+            color: var(--gold-dark);
+            margin-bottom: 5px;
+        }
+        
+        /* Contact Section */
+        .contact-info {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .contact-methods {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-method {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .contact-icon {
+            font-size: 30px;
+            color: var(--gold);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .footer-logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--gold);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 10px;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .usage-steps {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🥛</span>
+                    VITALIN Platinum
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                        <li><a href="#benefits">Manfaat</a></li>
+                        <li><a href="#contact">Pesan Sekarang</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Susu Kambing Bubuk VITALIN Platinum Royal Jelly</h1>
+            <p>Sehat, Bergizi, dan Halal - Solusi tepat untuk menjaga daya tahan tubuh, memperkuat tulang, dan menambah vitalitas secara alami.</p>
+            <a href="#contact" class="btn">Pesan Sekarang</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Produk</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>VITALIN Platinum Royal Jelly adalah susu kambing bubuk premium yang dipadukan dengan Royal Jelly murni, menjadikannya kombinasi sempurna antara nutrisi hewani dan superfood alami dari lebah madu.</p>
+                    <p>Produk ini diproses langsung dari peternakan sendiri yang memelihara kambing ras Saanen–Swiss, salah satu jenis kambing penghasil susu terbaik di dunia. Setiap butir susu diproses dengan teknologi modern dan higienis untuk menjaga kualitas nutrisi alami tanpa bahan kimia tambahan.</p>
+                    <p>Yang membuatnya istimewa, VITALIN Platinum dikombinasikan dengan Royal Jelly murni, cairan istimewa dari lebah madu yang dikenal sebagai makanan ratu lebah karena kandungan nutrisinya yang sangat lengkap.</p>
+                </div>
+                <div class="about-image">
+                    <!-- Gambar 1 -->
+                    <img src="https://via.placeholder.com/600x400" alt="VITALIN Platinum Royal Jelly">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeri Produk</h2>
+            <div class="gallery-grid">
+                <!-- Gambar 2 -->
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="Kemasan VITALIN Platinum">
+                </div>
+                <!-- Gambar 3 -->
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="Isi Produk VITALIN Platinum">
+                </div>
+                <!-- Gambar 4 -->
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="VITALIN Platinum Siap Disajikan">
+                </div>
+                <!-- Gambar 5 -->
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="Royal Jelly Murni">
+                </div>
+                <!-- Gambar 6 -->
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="Peternakan Kambing Saanen">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2 class="section-title">Manfaat VITALIN Platinum Royal Jelly</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🦴</div>
+                    <h3>Menjaga Kesehatan Tulang dan Sendi</h3>
+                    <p>Memperkuat tulang dan sendi, cocok untuk anak-anak dan lansia.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Meningkatkan Daya Tahan Tubuh</h3>
+                    <p>Meningkatkan sistem kekebalan tubuh secara alami.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Meningkatkan Energi dan Vitalitas</h3>
+                    <p>Memberikan stamina dan semangat hidup bagi pria dan wanita aktif.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💆</div>
+                    <h3>Membantu Kecantikan Kulit</h3>
+                    <p>Memperbaiki jaringan kulit, mencerahkan, dan menjaga elastisitas.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🍽️</div>
+                    <h3>Menyehatkan Pencernaan</h3>
+                    <p>Mudah dicerna dan cocok bagi intoleransi laktosa ringan.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🧠</div>
+                    <h3>Menjaga Fungsi Otak dan Konsentrasi</h3>
+                    <p>Meningkatkan daya ingat, konsentrasi, dan keseimbangan hormon tubuh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Composition Section -->
+    <section class="composition">
+        <div class="container">
+            <h2 class="section-title">Kandungan dan Komposisi</h2>
+            <div class="composition-content">
+                <div class="composition-item">
+                    <div class="composition-icon">🥛</div>
+                    <div>
+                        <h3>Susu Kambing Murni (50%)</h3>
+                        <p>Susu kambing dikenal sebagai sumber kalsium alami yang sangat baik untuk tulang dan gigi. Kandungan protein alaminya lebih mudah diserap tubuh dibanding susu sapi, membantu memperbaiki jaringan tubuh, menjaga massa otot, serta meningkatkan sistem imun.</p>
+                        <ul>
+                            <li>Menjaga kekuatan tulang dan sendi</li>
+                            <li>Membantu pembentukan sel darah merah</li>
+                            <li>Meningkatkan daya tahan tubuh</li>
+                            <li>Menyehatkan pencernaan karena rendah laktosa</li>
+                            <li>Mengandung antioksidan alami yang membantu regenerasi sel</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="composition-item">
+                    <div class="composition-icon">🍯</div>
+                    <div>
+                        <h3>Royal Jelly (10%)</h3>
+                        <p>Royal Jelly adalah cairan kental berwarna putih susu yang dihasilkan oleh lebah pekerja (Apis mellifera). Zat ini merupakan makanan khusus bagi ratu lebah, yang membuat ratu lebah hidup jauh lebih lama dibanding lebah biasa.</p>
+                        <p>Kandungan nutrisi Royal Jelly:</p>
+                        <ul>
+                            <li>Protein: MRJP (Major Royal Jelly Proteins) dan berbagai asam amino esensial</li>
+                            <li>Lemak: Asam lemak rantai menengah seperti 10-HDA</li>
+                            <li>Vitamin: Vitamin B kompleks (B1, B2, B3, B5, B6, B7, B9, B12)</li>
+                            <li>Mineral: Kalsium, zat besi, seng, kalium, magnesium</li>
+                            <li>Senyawa bioaktif: Royalactin, royalisin, apisin, dan senyawa fenolik</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Usage Section -->
+    <section class="usage">
+        <div class="container">
+            <h2 class="section-title">Aturan Pakai yang Tepat</h2>
+            <div class="usage-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Siapkan Gelas</h3>
+                    <p>Tuangkan isi kemasan ke dalam gelas</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Tambahkan Air</h3>
+                    <p>Tambahkan air panas 150 ml (bukan air mendidih)</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Aduk Hingga Rata</h3>
+                    <p>Aduk hingga semua bubuk larut sempurna</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Konsumsi Teratur</h3>
+                    <p>Minum pagi dan malam hari untuk hasil maksimal</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <p><strong>Untuk manfaat maksimal:</strong></p>
+                <p>• Pagi hari: 1 sachet sebelum sarapan</p>
+                <p>• Malam hari: 1 sachet sebelum tidur untuk membantu pemulihan tubuh saat istirahat</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Section -->
+    <section class="product-details">
+        <div class="container">
+            <h2 class="section-title">Detail Produk</h2>
+            <div class="details-grid">
+                <div class="detail-item">
+                    <div class="detail-label">Nama Produk</div>
+                    <div>VITALIN Platinum Royal Jelly</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Berat Bersih</div>
+                    <div>250 gram (10 sachet)</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Izin Edar BPOM</div>
+                    <div>MD 071211001300105</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Sertifikasi Halal</div>
+                    <div>ID 34110000753490522</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Produsen</div>
+                    <div>Diproses langsung di peternakan kambing ras Saanen – Swiss</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Komposisi</div>
+                    <div>Susu Kambing 50%, Krimer Nabati 20%, Gula 20%, Royal Jelly 10%</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Rasa</div>
+                    <div>Lembut, gurih, dan tidak amis</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Kode Produksi</div>
+                    <div>140125</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Pesan Sekarang</h2>
+            <div class="contact-info">
+                <p>Segera pesan dan rasakan khasiat VITALIN Platinum Royal Jelly</p>
+                <p>Melayani pembelian eceran dan grosir, serta pengiriman ke seluruh Indonesia</p>
+            </div>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <div class="contact-icon">📱</div>
+                    <div>0895-1398-0460</div>
+                </div>
+                <div class="contact-method">
+                    <div class="contact-icon">📱</div>
+                    <div>0822-4200-7345</div>
+                </div>
+                <div class="contact-method">
+                    <div class="contact-icon">📱</div>
+                    <div>0857-2940-9426</div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <h3>Wilayah Pengiriman</h3>
+                <p>Sumatera Utara, Sumatera Barat, Lampung, Jawa Tengah, Jawa Timur, Yogyakarta, Sulawesi Selatan, Gorontalo, Aceh, Jakarta</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">VITALIN Platinum Royal Jelly</div>
+                <p>Susu Kambing Bubuk Premium dengan Royal Jelly - Sehat, Bergizi, dan Halal</p>
+                <p>&copy; 2023 VITALIN Platinum. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
